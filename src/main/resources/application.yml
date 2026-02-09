@@ -1,0 +1,14 @@
+# ????????8080??????
+server:
+  port: 8088
+spring:
+  mqtt:
+    broker-url: tcp://localhost:10883
+    client-id: weather-aircraft-mqtt
+    username: ${MQTT_USERNAME:}  # ??????
+    password: ${MQTT_PASSWORD:}
+    connection-timeout: 30
+    keep-alive-interval: 60
+    default-topic: aircraft/attitude
+    publish-topic: weather/data
+    qos: 1
